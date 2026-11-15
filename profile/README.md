@@ -117,6 +117,23 @@ NakodaX lets software run on customer infrastructure while your proprietary logi
 
 Package sources: [homebrew-tap](https://github.com/nakodax/homebrew-tap) and [scoop-bucket](https://github.com/nakodax/scoop-bucket).
 
+## Try it yourself
+
+Our code is public. Our source is not. Protected by NakodaX.
+
+| Repository | What you can do |
+|---|---|
+| [nkx-sample-app](https://github.com/nakodax/nkx-sample-app) | Unlock a small encrypted app on your own computer with a free trial key |
+| [nkx-source-protection](https://github.com/nakodax/nkx-source-protection) | Clone it, open a file and see the encrypted source |
+| [nkx-data-protection](https://github.com/nakodax/nkx-data-protection) | Clone it, open a file and see the encrypted source |
+| [nkx-document-protection](https://github.com/nakodax/nkx-document-protection) | Clone it, open a file and see the encrypted source |
+
+Read the story:
+
+* [Our code is public. Our source is not.](https://nakodax.com/blog/what-an-encrypted-repository-looks-like-on-github)
+* [Can you ship your source code to a customer without them reading it?](https://nakodax.com/blog/ship-source-code-without-readable-copy)
+* [How do you protect source code in a CI build?](https://nakodax.com/blog/how-to-protect-source-code-in-ci)
+
 ## Frequently asked questions
 
 ### What is NakodaX?
