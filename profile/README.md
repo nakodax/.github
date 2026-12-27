@@ -25,17 +25,36 @@ NakodaX does not store or access the readable version of your content. Documents
 
 Protect contracts, presentations, PDFs, spreadsheets, photos, and other sensitive files.
 
+* Require an NDA before a file opens, with a signed record of who agreed and when
+* Share a whole deal in one Data Room, with one NDA for the room
+* Protect attachments in Gmail and Outlook on the web
+* Redact sensitive details from PDFs and images before sharing
+* Add a watermark that shows who is reading
+
 [Learn more](https://nakodax.com/documents) · [Open the platform](https://box.nakodax.com)
 
 ### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/nakodax-source-tile.svg" width="28" height="28" align="center" alt=""> Source protection
 
 Let customers run your software on their own infrastructure without giving them a readable copy of your source code.
 
+* Protect code written in Python, JavaScript, TypeScript, and SQL
+* Connect repositories from GitHub, GitLab, and Bitbucket
+* Find your most valuable code, then choose what to lock
+* Give developers stand-in code, so they can build and test without the real code
+* Require a second admin to approve changes to locked code
+* See where protected software runs and when it last checked in
+
 [Learn more](https://nakodax.com/source) · [Open the platform](https://app.nakodax.com)
 
 ### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/nakodax-data-tile.svg" width="28" height="28" align="center" alt=""> Data protection
 
 Extract data from your warehouse, apply protection, and securely share it with vendors, partners, and customers.
+
+* Connect Snowflake, Databricks, BigQuery, ClickHouse, and PostgreSQL
+* Connect Amazon S3, Azure Blob Storage, Google Cloud Storage, and SFTP
+* Switch off one partner without affecting the others
+* Let partners ask for more time, and decide each request
+* See every read, and get an alert when a feed is late or fails
 
 [Learn more](https://nakodax.com/data) · [Open the platform](https://data.nakodax.com)
 
@@ -114,9 +133,11 @@ Extract data from a warehouse, protect it, and share it with the people who need
 * Work with Snowflake and Databricks without requiring Enterprise editions
 * Keep data in your environment without storing it on NakodaX servers
 
-### AI access
+### AI Protection
 
-AI tools can access NakodaX protected content only during an authorized open. If access is revoked, the content can no longer be opened by people or AI tools.
+AI Protection is built into Document, Data, and Source protection. Content is locked with AES-256 encryption, so a protected copy pasted into an AI tool is not readable. To let AI read part of a file, redact it or share only the part you choose.
+
+NakodaX does not block AI tools, and it cannot protect a readable copy that someone already has.
 
 ### Source code and intellectual property
 
@@ -185,6 +206,18 @@ A password protects a file only until someone shares the password or the file. N
 ### Can NakodaX read my content?
 
 No. Documents are encrypted before upload, data stays in your environment, and source code stays protected inside your own software.
+
+### Can you revoke a document after sending it?
+
+Yes. When you revoke access in NakodaX Document Protection, every protected copy stops opening, even one that was downloaded or forwarded. You can also set an expiry date or limit the number of opens. Revoking does not erase what someone has already seen.
+
+### How do you share data with a partner without giving them the whole table?
+
+NakodaX Data Protection gives each partner their own view, with only the rows and columns they need. Sensitive columns can be hidden or sealed. You can set an end date, or switch off one partner while the others carry on.
+
+### Can customers run your software without reading the source code?
+
+Yes. With NakodaX Source Protection, the files you choose stay encrypted on the customer's servers. Python, JavaScript, and TypeScript files open in memory only while the software runs. Each customer has their own key, so you can end access for one without affecting the rest. Access stops the next time the software starts or checks in.
 
 ### What is NakodaX Governor?
 
