@@ -21,23 +21,33 @@ NakodaX does not store or access the readable version of your content. Documents
 
 ## Our products
 
-### Document protection
+### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/nakodax-documents-tile.svg" width="28" height="28" align="center" alt=""> Document protection
 
 Protect contracts, presentations, PDFs, spreadsheets, photos, and other sensitive files.
 
 [Learn more](https://nakodax.com/documents) · [Open the platform](https://box.nakodax.com)
 
-### Source protection
+### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/nakodax-source-tile.svg" width="28" height="28" align="center" alt=""> Source protection
 
 Let customers run your software on their own infrastructure without giving them a readable copy of your source code.
 
 [Learn more](https://nakodax.com/source) · [Open the platform](https://app.nakodax.com)
 
-### Data Pipelines
+### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/nakodax-data-tile.svg" width="28" height="28" align="center" alt=""> Data protection
 
 Extract data from your warehouse, apply protection, and securely share it with vendors, partners, and customers.
 
 [Learn more](https://nakodax.com/data) · [Open the platform](https://data.nakodax.com)
+
+## Also from NakodaX
+
+### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/governor-icon.svg" width="28" height="28" align="center" alt=""> NakodaX Governor
+
+Check the requests your apps and agents send to AI before it answers, stop sensitive data going out, and check the reply. For AI security, governance, and compliance.
+
+[Learn more](https://governorai.studio) · [Open the platform](https://app.governorai.studio) · [Try the demo](https://demo.governorai.studio)
+
+For developers: [Claude Code plugin](https://github.com/nakodax/claude-code-plugins) · [TypeScript SDK](https://www.npmjs.com/package/@nakodax/governor) · [Python SDK](https://pypi.org/project/nkx-governor/)
 
 ## What NakodaX can protect
 
@@ -61,7 +71,7 @@ Encrypt attachments before they leave your device. A forwarded, archived, or lea
 
 Choose who can view a photo or video, set how long access lasts, limit views, and revoke access whenever needed.
 
-### Data Pipelines
+### Data protection
 
 Extract data from a warehouse, protect it, and share it with the people who need it.
 
