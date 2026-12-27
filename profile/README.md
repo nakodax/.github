@@ -43,9 +43,37 @@ Extract data from your warehouse, apply protection, and securely share it with v
 
 ### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/governor-icon.svg" width="28" height="28" align="center" alt=""> NakodaX Governor
 
-Check the requests your apps and agents send to AI before it answers, stop sensitive data going out, and check the reply. For AI security, governance, and compliance.
+NakodaX Governor (also called Governor AI) is an AI security, governance, and compliance platform. It checks the requests your apps and agents send to AI before it answers, stops sensitive data going out, and checks the reply. In preview.
+
+* Find personal data, passwords, API keys, and card numbers in prompts, replies, and agent actions
+* Allow, adjust, or block each request, with the rule that applied and the reason
+* Keep an audit log of every decision as evidence
+* Start in monitor mode, then enforce when you are ready
+* Add it with Python, TypeScript, a REST API, or the Claude Code plugin
+
+**Regulation packs.** Each pack is a set of rules for one regulation or risk:
+
+| Area | Packs |
+|---|---|
+| Privacy and data protection | GDPR, DPDP India, personal data (US, UK, India) |
+| Healthcare | HIPAA |
+| Financial services | FINRA communications (Rule 2210), investment suitability, trade confirmation |
+| Contracts and AI assistants | Contract review, AI assistant safety |
+
+Governor helps you check content against these rules. It does not certify compliance or replace your own review.
 
 [Learn more](https://governorai.studio) · [Open the platform](https://app.governorai.studio) · [Try the demo](https://demo.governorai.studio)
+
+**Demo apps.** See Governor working inside a business app:
+
+| Demo | For |
+|---|---|
+| [Check client recommendations before they are sent](https://demo.governorai.studio/demo-apps/wealth-advisor) | Wealth advisory |
+| [Check broker trade confirmations before settlement](https://demo.governorai.studio/demo-apps/trade-confirmation) | Trade operations |
+| [Check contracts before signing](https://demo.governorai.studio/demo-apps/legal-risk) | Legal |
+| [Check data use against GDPR before launch](https://demo.governorai.studio/demo-apps/gdpr-audit) | Privacy, EU |
+| [Check data use against the DPDP Act before launch](https://demo.governorai.studio/demo-apps/dpdp-desk) | Privacy, India |
+| [Review a client’s DPDP documents and draft the control register](https://demo.governorai.studio/demo-apps/dpdp-review) | Chartered accountants, India |
 
 For developers: [Claude Code plugin](https://github.com/nakodax/claude-code-plugins) · [TypeScript SDK](https://www.npmjs.com/package/@nakodax/governor) · [Python SDK](https://pypi.org/project/nkx-governor/)
 
@@ -157,6 +185,22 @@ A password protects a file only until someone shares the password or the file. N
 ### Can NakodaX read my content?
 
 No. Documents are encrypted before upload, data stays in your environment, and source code stays protected inside your own software.
+
+### What is NakodaX Governor?
+
+NakodaX Governor checks every request your apps and agents send to AI before the AI answers, and checks the reply. It finds personal data and secrets, applies the regulation packs you choose, and returns a decision: allowed, adjusted, or blocked. Each decision is kept in an audit log.
+
+### Which regulations does NakodaX Governor check?
+
+Governor has packs for GDPR, HIPAA, FINRA communications, and India's DPDP Act, along with personal data, investment suitability, trade confirmation, contract review, and AI assistant safety. If your rules are not covered, Governor can build a custom pack around your policies.
+
+### How is Governor different from AI guardrails and AI governance tools?
+
+AI guardrails typically flag categories such as personal data or toxic content. AI governance platforms typically track models, risks, and paperwork. Governor decides whether each request and reply meets the rule that applies, names the rule, and keeps the evidence.
+
+### Does Governor make my business compliant?
+
+No tool can do that on its own. Governor helps you check content against the rules its packs name and keeps a record of every decision. It is not legal advice.
 
 ## Follow our work
 
