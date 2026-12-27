@@ -1,10 +1,12 @@
 # NakodaX
 
+**Business IP Protection Platform**
+
 ## Control documents, data, and code after you send them
 
-NakodaX helps you keep control of sensitive work after you share it.
+NakodaX is a platform for secure document sharing, secure data sharing with partners, and source code protection. It keeps your documents, data, and code encrypted and under your control after you share them. NakodaX also builds NakodaX Governor, for AI security, AI governance, and AI compliance.
 
-It protects documents, data pipelines, media, email attachments, and software with encryption and permission checks at the point of use. You can change, limit, or revoke access at any time, including after content has been shared, downloaded, or forwarded.
+NakodaX protects documents, data pipelines, media, email attachments, and software with encryption and permission checks at the point of use. You can change, limit, or revoke access at any time, including after content has been shared, downloaded, or forwarded.
 
 🔗 **Website:** [nakodax.com](https://nakodax.com)  
 💼 **LinkedIn:** [linkedin.com/company/nakodax](https://www.linkedin.com/company/nakodax)  
@@ -21,7 +23,7 @@ NakodaX does not store or access the readable version of your content. Documents
 
 ## Our products
 
-### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/nakodax-documents-tile.svg" width="28" height="28" align="center" alt=""> Document protection
+### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/nakodax-documents-tile.svg" width="28" height="28" align="center" alt=""> NakodaX Document Protection
 
 Protect contracts, presentations, PDFs, spreadsheets, photos, and other sensitive files.
 
@@ -33,7 +35,7 @@ Protect contracts, presentations, PDFs, spreadsheets, photos, and other sensitiv
 
 [Learn more](https://nakodax.com/documents) · [Open the platform](https://box.nakodax.com)
 
-### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/nakodax-source-tile.svg" width="28" height="28" align="center" alt=""> Source protection
+### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/nakodax-source-tile.svg" width="28" height="28" align="center" alt=""> NakodaX Source Protection
 
 Let customers run your software on their own infrastructure without giving them a readable copy of your source code.
 
@@ -46,7 +48,7 @@ Let customers run your software on their own infrastructure without giving them 
 
 [Learn more](https://nakodax.com/source) · [Open the platform](https://app.nakodax.com)
 
-### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/nakodax-data-tile.svg" width="28" height="28" align="center" alt=""> Data protection
+### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/nakodax-data-tile.svg" width="28" height="28" align="center" alt=""> NakodaX Data Protection
 
 Extract data from your warehouse, apply protection, and securely share it with vendors, partners, and customers.
 
@@ -62,7 +64,7 @@ Extract data from your warehouse, apply protection, and securely share it with v
 
 ### <img src="https://raw.githubusercontent.com/nakodax/.github/HEAD/profile/images/governor-icon.svg" width="28" height="28" align="center" alt=""> NakodaX Governor
 
-NakodaX Governor (also called Governor AI) is an AI security, governance, and compliance platform. It checks the requests your apps and agents send to AI before it answers, stops sensitive data going out, and checks the reply. In preview.
+NakodaX Governor (also called Governor AI) is a platform for AI security, AI governance, and AI compliance. It checks the requests your apps and agents send to AI before it answers, stops sensitive data going out, and checks the reply. In preview.
 
 * Find personal data, passwords, API keys, and card numbers in prompts, replies, and agent actions
 * Allow, adjust, or block each request, with the rule that applied and the reason
@@ -96,6 +98,26 @@ Governor helps you check content against these rules. It does not certify compli
 
 For developers: [Claude Code plugin](https://github.com/nakodax/claude-code-plugins) · [TypeScript SDK](https://www.npmjs.com/package/@nakodax/governor) · [Python SDK](https://pypi.org/project/nkx-governor/)
 
+#### Governor for developers, inside Claude
+
+**Keep coding at full speed, with a compliance record that builds itself.** Governor works inside Claude Code and claude.ai. It flags API keys, passwords, and customer data that slip into prompts, tool calls, and replies, and keeps the evidence your security and compliance teams ask for.
+
+| | What it does | What you get |
+|---|---|---|
+| **Claude Code plugin** | Checks each prompt against your organization's rules, and scans tool calls and replies for personal data and secrets | Runs in the background and never blocks or delays your work. Sign in once, with no API key to copy |
+| **MCP connector** | Gives Claude two read-only tools: `check_message` checks text against your rules, and `scan_text` finds personal data and secrets | Ask Claude to check a message, log, or snippet before you share it, and get a decision with an audit ID |
+
+Install the plugin in Claude Code:
+
+```
+/plugin marketplace add nakodax/claude-code-plugins
+/plugin install nakodax-governor@nakodax
+```
+
+The plugin includes the connector: run `/mcp` and choose Governor to sign in. For claude.ai, add `https://api.governorai.studio/mcp` as a custom connector.
+
+The plugin sends prompts, tool inputs and results, and replies to your Governor app. The connector sends only the text Claude passes to it. [Read the setup guide](https://governorai.studio/connect-claude).
+
 ## What NakodaX can protect
 
 ### Documents
@@ -118,7 +140,7 @@ Encrypt attachments before they leave your device. A forwarded, archived, or lea
 
 Choose who can view a photo or video, set how long access lasts, limit views, and revoke access whenever needed.
 
-### Data protection
+### Data
 
 Extract data from a warehouse, protect it, and share it with the people who need it.
 
@@ -135,7 +157,7 @@ Extract data from a warehouse, protect it, and share it with the people who need
 
 ### AI Protection
 
-AI Protection is built into Document, Data, and Source protection. Content is locked with AES-256 encryption, so a protected copy pasted into an AI tool is not readable. To let AI read part of a file, redact it or share only the part you choose.
+AI Protection is built into NakodaX Document Protection, Data Protection, and Source Protection. Content is locked with AES-256 encryption, so a protected copy pasted into an AI tool is not readable. To let AI read part of a file, redact it or share only the part you choose.
 
 NakodaX does not block AI tools, and it cannot protect a readable copy that someone already has.
 
